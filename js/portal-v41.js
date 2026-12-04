@@ -8,3 +8,20 @@ if(header){const nav=header.querySelector('#nav');if(nav){const prefix=header.da
 const social=document.querySelector('.portal-footer .portal-social');
 if(social){social.replaceChildren(...contacts.map(([label,url,key])=>{const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.innerHTML=icons[key]||'';const span=document.createElement('span');span.textContent=label;a.append(span);return a;}));}
 })();
+
+/* V4.1: controle único do menu móvel; mantém os demais scripts intactos. */
+(()=>{'use strict';
+ const header=document.querySelector('.portal-header');
+ const button=header?.querySelector('.menu'), nav=header?.querySelector('#nav');
+ if(!button||!nav)return;
+ const mobile=window.matchMedia('(max-width: 950px)');
+ function setOpen(open){nav.classList.toggle('open',open);button.setAttribute('aria-expanded',String(open));}
+ function close(){setOpen(false);}
+ // Captura o clique antes dos manipuladores legados para evitar dupla alternância.
+ button.addEventListener('click',event=>{if(!mobile.matches)return;event.stopImmediatePropagation();setOpen(!nav.classList.contains('open'));},true);
+ nav.addEventListener('click',event=>{if(mobile.matches&&event.target.closest('a'))close();});
+ document.addEventListener('click',event=>{if(mobile.matches&&!header.contains(event.target))close();});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mobile.matches&&nav.classList.contains('open')){close();button.focus();}});
+ if(mobile.addEventListener)mobile.addEventListener('change',close);else if(mobile.addListener)mobile.addListener(close);
+ close();
+})();
