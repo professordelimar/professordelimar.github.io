@@ -19,6 +19,7 @@ Nelson Ribeiro-Filho, conhecido como Professor Delimar, é licenciado em Matemá
 | Apresentações didáticas | 92 | [Central de Slides](https://professordelimar.github.io/slides.html) |
 | Slides para consulta | 940 | [Central de Slides](https://professordelimar.github.io/slides.html) |
 | E-books de amostra | 39 | [Publicações](https://professordelimar.github.io/livros.html) |
+| Ferramentas matemáticas | 35 | [Materiais gratuitos](https://professordelimar.github.io/materiais.html) |
 | Produtos e coleções | 12 | [Publicações](https://professordelimar.github.io/livros.html) |
 
 Os simulados e slides podem ser consultados diretamente no navegador, sem cadastro. Os PDFs originais das apresentações não são disponibilizados no repositório público. As publicações incluem amostras e referências externas para quem desejar conhecer os materiais completos.
@@ -59,7 +60,7 @@ Para agendamento de aulas particulares, mentorias, parcerias e solicitação de 
 
 ## Tecnologia e manutenção
 
-O portal utiliza HTML, CSS e JavaScript, com hospedagem estática no GitHub Pages. Os conteúdos são organizados em catálogos e atualizados progressivamente. A versão 4.1 contempla aprimoramentos na apresentação profissional, navegação, identidade visual, atendimento, responsividade e SEO. A validação funcional final dessa versão permanece em andamento.
+O portal utiliza HTML, CSS e JavaScript, com hospedagem estática no GitHub Pages. Os conteúdos são organizados em catálogos e atualizados progressivamente. A versão 4.1 contempla aprimoramentos na apresentação profissional, navegação, identidade visual, atendimento, responsividade e SEO. A versão 4.1 foi aprovada pelo usuário em 22 verificações. A versão 4.2 acrescenta 35 ferramentas gratuitas: 33 calculadoras e aplicações em seis áreas, mais dois geradores. Os cálculos são executados no navegador, sem cadastro.
 
 ## Direitos autorais
 
