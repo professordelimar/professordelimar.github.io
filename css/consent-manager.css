@@ -1,0 +1,18 @@
+/* Preferências de privacidade (medição de audiência). Usa as cores do portal. */
+.pdc-banner,.pdc-panel{position:fixed;left:12px;bottom:12px;z-index:2147483000;width:min(400px,calc(100% - 24px));max-height:70vh;overflow:auto;background:#fff;color:#15283e;border:1px solid #dce4ed;border-left:4px solid #e9652d;border-radius:10px;box-shadow:0 8px 28px rgba(9,27,49,.22);padding:14px 16px;font-size:14px;line-height:1.45;font-family:inherit}
+.pdc-panel{z-index:2147483001}
+.pdc-banner[hidden],.pdc-panel[hidden]{display:none}
+.pdc-title{margin:0 0 6px;font-size:15px;font-weight:700;color:#091b31}
+.pdc-text{margin:0 0 10px}
+.pdc-text a,.pdc-foot a{color:#285ba4;text-decoration:underline}
+.pdc-status{margin:0 0 10px;font-weight:600;color:#091b31}
+.pdc-actions{display:flex;flex-wrap:wrap;gap:8px}
+.pdc-btn{flex:1 1 140px;min-height:40px;padding:8px 12px;border:2px solid #091b31;border-radius:8px;background:#091b31;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.pdc-btn:hover{background:#285ba4;border-color:#285ba4}
+.pdc-btn:focus-visible,.pdc-x:focus-visible,.pdc-foot a:focus-visible,.pdc-link:focus-visible{outline:3px solid #e9652d;outline-offset:2px}
+.pdc-x{position:absolute;top:4px;right:6px;width:32px;height:32px;border:0;background:transparent;color:#52647a;font-size:20px;line-height:1;cursor:pointer;border-radius:6px}
+.pdc-x:hover{color:#091b31;background:#f5f7fa}
+.pdc-foot{margin:18px 12px 12px;text-align:center;font-size:12px;color:#52647a}
+.pdc-link{color:inherit;text-decoration:underline;cursor:pointer}
+@media (max-width:520px){.pdc-banner,.pdc-panel{left:8px;right:8px;bottom:8px;width:auto;max-height:60vh}}
+@media print{.pdc-banner,.pdc-panel,.pdc-foot{display:none!important}}
